@@ -1,0 +1,166 @@
+body {
+    margin: 0;
+    background-color: #07070f;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* ===== BANNER GRANDE ===== */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px;
+    background-color: #15152a;
+    border-bottom: 4px solid #8a2be2;
+    box-shadow: 0 0 25px #8a2be2;
+}
+
+header h1 {
+    font-size: 48px;
+    margin: 0;
+    background: linear-gradient(90deg, red, yellow, lime, cyan, blue, magenta, red);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: arcoiris 4s linear infinite;
+}
+
+@keyframes arcoiris {
+    to { background-position: 200%; }
+}
+
+header a {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#buscador {
+    flex: 1;
+    min-width: 200px;
+    padding: 18px 25px;
+    font-size: 20px;
+    border-radius: 35px;
+    border: 2px solid #00ffcc;
+}
+
+/* ===== PRODUCTOS ===== */
+.catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.producto {
+    background-color: #15152a;
+    border: 2px solid red;
+    border-radius: 12px;
+    width: 250px;
+    padding: 15px;
+    animation: luzRGB 6s linear infinite;
+    transition: transform 0.3s;
+}
+
+.producto:hover {
+    transform: scale(1.08);
+}
+
+.producto img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 8px;
+}
+
+@keyframes luzRGB {
+    0%, 100% { border-color: red;  box-shadow: 0 0 20px red; }
+    33%      { border-color: lime; box-shadow: 0 0 20px lime; }
+    66%      { border-color: blue; box-shadow: 0 0 20px blue; }
+}
+
+/* ===== BOTONES ===== */
+button {
+    background-color: transparent;
+    color: #00ffcc;
+    border: 2px solid #00ffcc;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00ffcc;
+    color: black;
+}
+
+header button {
+    font-size: 24px;
+    padding: 14px 24px;
+}
+
+/* ===== CARRITO ===== */
+#carrito {
+    border: 2px solid #00ffcc;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 0 auto 25px;
+    max-width: 500px;
+}
+
+#lista, #resumen {
+    list-style: none;
+    padding: 0;
+}
+
+/* ===== AVISO ===== */
+#aviso {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #8a2be2;
+    padding: 15px 25px;
+    border-radius: 10px;
+    opacity: 0;
+    transition: 0.4s;
+    pointer-events: none;
+}
+
+#aviso.visible {
+    opacity: 1;
+}
+
+/* ===== CONTACTO ===== */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #15152a;
+    border-top: 2px solid #00ffcc;
+}
+
+footer a {
+    color: #00ffcc;
+}
+
+/* ===== VENTANA DE COMPRA ===== */
+dialog {
+    background-color: #15152a;
+    color: white;
+    border: 2px solid #00ffcc;
+    border-radius: 12px;
+    width: 300px;
+}
+
+dialog input, dialog select, dialog button {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 8px;
+}
