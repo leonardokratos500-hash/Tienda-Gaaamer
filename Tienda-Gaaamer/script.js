@@ -1,5 +1,3 @@
-// ===== DATOS DE LOS PRODUCTOS =====
-// Cambia las especificaciones por las de tus productos reales.
 let catalogo = {
     Mouse: {
         precio: 30.00,
@@ -23,7 +21,6 @@ let catalogo = {
     }
 };
 
-// ===== CARRITO =====
 let productos = [];
 let total = 0;
 
@@ -53,7 +50,6 @@ function mostrar() {
     }
 }
 
-// ===== AVISO "AL CARRITO" =====
 let reloj;
 
 function avisar(nombre) {
@@ -67,7 +63,6 @@ function avisar(nombre) {
     }, 2000);
 }
 
-// ===== ESPECIFICACIONES =====
 function verSpecs(nombre) {
     let producto = catalogo[nombre];
 
@@ -88,7 +83,6 @@ function verSpecs(nombre) {
     document.getElementById("specs").showModal();
 }
 
-// ===== FINALIZAR COMPRA =====
 function comprar() {
     if (productos.length === 0) {
         alert("Tu carrito está vacío");
@@ -112,7 +106,6 @@ function confirmar(event) {
     cerrar();
 }
 
-// ===== BUSCADOR =====
 function buscar() {
     let texto = document.getElementById("buscador").value.toLowerCase();
 
