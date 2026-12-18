@@ -6,7 +6,6 @@ body {
     text-align: center;
 }
 
-/* ===== BANNER SUPERIOR ===== */
 header {
     display: flex;
     flex-wrap: wrap;
@@ -95,7 +94,6 @@ header button {
     66%      { border-color: blue; box-shadow: 0 0 20px blue; }
 }
 
-/* ===== BOTONES ===== */
 button {
     background-color: transparent;
     color: #00ffcc;
@@ -113,7 +111,6 @@ button:hover {
     box-shadow: 0 0 20px #00ffcc;
 }
 
-/* ===== CARRITO ===== */
 #carrito {
     border: 2px solid #00ffcc;
     border-radius: 10px;
@@ -129,7 +126,6 @@ button:hover {
     color: #00ffcc;
 }
 
-/* ===== AVISO ===== */
 #aviso {
     position: fixed;
     bottom: 20px;
@@ -151,7 +147,6 @@ button:hover {
     transform: translateY(0);
 }
 
-/* ===== CONTACTO ===== */
 footer {
     margin-top: 40px;
     padding: 20px;
@@ -168,7 +163,6 @@ footer a:hover {
     text-shadow: 0 0 10px #00ffcc;
 }
 
-/* ===== VENTANAS (ESPECIFICACIONES Y COMPRA) ===== */
 dialog {
     background-color: #15152a;
     color: white;
