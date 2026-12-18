@@ -2,91 +2,117 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TiendaGaaamer</title>
     <link rel="stylesheet" href="Estilos.css">
 </head>
 <body>
+
+    <!-- ===== BANNER SUPERIOR ===== -->
     <header>
         <h1>TiendaGaaamer</h1>
         <a href="#contacto">☰ Contacto</a>
+        <input id="buscador" placeholder="Buscar en TiendaGaaamer" oninput="buscar()">
         <button onclick="comprar()">🛒 <span id="contador">0</span></button>
     </header>
 
     <p>Los mejores accesorios para jugadores de PC, pura calidad a buen precio.</p>
+
     <h2>PRODUCTOS DESTACADOS</h2>
 
-
+    <!-- ===== CARRITO ===== -->
     <div id="carrito">
-    🛒 Productos: <span id="cantidad">0</span> | Total: S/ <span id="total">0.00</span>
-    <button onclick="vaciar()">Vaciar</button>
-    <button onclick="comprar()">Finalizar compra</button>
-</div>
-<ul id="lista"></ul>
+        🛒 Productos: <span id="cantidad">0</span> | Total: S/ <span id="total">0.00</span>
+        <button onclick="comprar()">Finalizar compra</button>
+        <button onclick="vaciar()">Vaciar</button>
+    </div>
 
+    <ul id="lista"></ul>
 
+    <!-- ===== CATÁLOGO ===== -->
     <div class="catalogo">
 
-    <div class="producto">
-    <img src="images/mouse.jpg" alt="Mouse gamer RGB">
-    <h3>Mouse gamer RGB</h3>
-    <p>S/ 30.00</p>
-    <button onclick="agregar('Mouse', 30.00)">Comprar</button>
+        <div class="producto">
+            <img src="images/mouse.jpg" alt="Mouse gamer RGB">
+            <h3>Mouse gamer RGB</h3>
+            <p>S/ 30.00</p>
+            <button onclick="verSpecs('Mouse')">Ver especificaciones</button>
+            <button onclick="agregar('Mouse', 30.00)">Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="images/mando.jpg" alt="Mando gamer (Colores variados)">
+            <h3>Mando gamer (Colores variados)</h3>
+            <p>S/ 35.00</p>
+            <button onclick="verSpecs('Mando')">Ver especificaciones</button>
+            <button onclick="agregar('Mando', 35.00)">Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="images/teclado.jpg" alt="Teclado gamer RGB">
+            <h3>Teclado gamer RGB</h3>
+            <p>S/ 40.90</p>
+            <button onclick="verSpecs('Teclado')">Ver especificaciones</button>
+            <button onclick="agregar('Teclado', 40.90)">Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="images/gafas.jpg" alt="Gafas de realidad virtual">
+            <h3>Gafas de realidad virtual</h3>
+            <p>S/ 45.90</p>
+            <button onclick="verSpecs('Gafas')">Ver especificaciones</button>
+            <button onclick="agregar('Gafas', 45.90)">Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="images/carcasa.jpg" alt="Carcasa para PC gamer">
+            <h3>Carcasa para PC gamer</h3>
+            <p>S/ 20.00</p>
+            <button onclick="verSpecs('Carcasa')">Ver especificaciones</button>
+            <button onclick="agregar('Carcasa', 20.00)">Comprar</button>
+        </div>
+
     </div>
 
-    <div class="producto">
-    <img src="images/mando.jpg" alt="Mando gamer (Colores variados)">
-    <h3>Mando gamer (Colores variados)</h3>
-    <p>S/ 35.00</p>
-    <button onclick="agregar('Mando', 35.00)">Comprar</button>
-    </div>
-
-    <div class="producto">
-    <img src="images/teclado.jpg" alt="Teclado gamer RGB">
-    <h3>Teclado gamer RGB</h3>
-    <p>S/ 40.90</p>
-    <button onclick="agregar('Teclado', 40.90)">Comprar</button>
-    </div>
-
-    <div class="producto">
-    <img src="images/gafas.jpg" alt="Gafas de realidad virtual">
-    <h3>Gafas de realidad virtual</h3>
-    <p>S/ 45.90</p>
-    <button onclick="agregar('Gafas', 45.90)">Comprar</button>
-    </div>
-
-    <div class="producto">
-    <img src="images/carcasa.jpg" alt="Carcasa para PC gamer">
-    <h3>Carcasa para PC gamer</h3>
-    <p>S/ 20.00</p>
-    <button onclick="agregar('Carcasa', 20.00)">Comprar</button></div>
-    </div>
-
+    <!-- ===== CONTACTO ===== -->
     <footer id="contacto">
-    <h2>Contáctanos</h2>
-    <p>📧 <a href="mailto:tucorreo@gmail.com">tucorreo@gmail.com</a></p>
-    <p>📱 <a href="tel:+51999999999">999 999 999</a></p>
-    <p>💬 <a href="https://wa.me/51999999999" target="_blank">Escríbenos por WhatsApp</a></p>
-    <p>📍 Lima, Perú</p>
-    <p>🕘 Lunes a sábado, de 9 a. m. a 7 p. m.</p>
-</footer>
+        <h2>Contáctanos</h2>
+        <p>📧 <a href="mailto:tucorreo@gmail.com">tucorreo@gmail.com</a></p>
+        <p>📱 <a href="tel:+51999999999">999 999 999</a></p>
+        <p>💬 <a href="https://wa.me/51999999999" target="_blank">Escríbenos por WhatsApp</a></p>
+        <p>📍 Lima, Perú</p>
+        <p>🕘 Lunes a sábado, de 9 a. m. a 7 p. m.</p>
+    </footer>
 
-<dialog id="compra">
-    <h2>Resumen de tu compra</h2>
-    <ul id="resumen"></ul>
-    <p>Total: S/ <span id="totalFinal"></span></p>
+    <!-- ===== AVISO AL AGREGAR ===== -->
+    <div id="aviso"></div>
 
-    <form onsubmit="confirmar(event)">
-        <input id="cliente" placeholder="Tu nombre" required>
-        <select>
-            <option>Yape / Plin</option>
-            <option>Efectivo contra entrega</option>
-        </select>
-        <button type="submit">Confirmar pedido</button>
-        <button type="button" onclick="cerrar()">Seguir comprando</button>
-    </form>
-</dialog>
+    <!-- ===== VENTANA: ESPECIFICACIONES ===== -->
+    <dialog id="specs">
+        <h2 id="specsTitulo"></h2>
+        <p id="specsPrecio"></p>
+        <ul id="specsLista"></ul>
+        <button id="specsAgregar">Agregar al carrito</button>
+        <button onclick="document.getElementById('specs').close()">Cerrar</button>
+    </dialog>
 
-<script src="script.js"></script>
+    <!-- ===== VENTANA: FINALIZAR COMPRA ===== -->
+    <dialog id="compra">
+        <h2>Resumen de tu compra</h2>
+        <ul id="resumen"></ul>
+        <p>Total: S/ <span id="totalFinal"></span></p>
 
+        <form onsubmit="confirmar(event)">
+            <input id="cliente" placeholder="Tu nombre" required>
+            <select>
+                <option>Yape / Plin</option>
+                <option>Efectivo contra entrega</option>
+            </select>
+            <button type="submit">Confirmar pedido</button>
+            <button type="button" onclick="cerrar()">Seguir comprando</button>
+        </form>
+    </dialog>
+
+    <script src="script.js"></script>
 </body>
 </html>
